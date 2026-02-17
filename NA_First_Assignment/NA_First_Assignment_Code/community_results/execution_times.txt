@@ -1,0 +1,6 @@
+Community Detection Algorithm Execution Times
+========================================
+
+Louvain Algorithm: 0.06 seconds
+Girvan-Newman Algorithm: 12.896668672561646
+Leiden Algorithm: 0.01 seconds

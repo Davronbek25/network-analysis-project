@@ -1,0 +1,38 @@
+Bio-Diseasome Graph Characteristics Analysis
+=========================================
+
+Domain Information:
+-----------------
+
+The Bio-Diseasome network represents the relationships between human diseases and their genetic associations. 
+In this network:
+- Nodes represent diseases
+- Edges connect diseases that share at least one gene or have similar genetic profiles
+- The network helps in understanding how different diseases are related at the genetic level
+- It can reveal clusters of diseases with similar genetic underpinnings
+- This network is valuable for identifying potential new therapeutic targets and understanding disease comorbidities
+
+The bio-diseasome was introduced in a landmark paper "The human disease network" (Goh et al., PNAS, 2007), 
+which constructed a network where two diseases are connected if they share at least one gene with mutations 
+associated with both diseases. This approach helps identify unexpected relationships between seemingly 
+unrelated diseases and provides insights into the genetic basis of human disease.
+
+
+Basic Metrics:
+-------------
+Number of nodes: 516
+Number of edges: 1188
+Is connected: True
+Diameter: 15
+Average clustering coefficient: 0.6358
+Degree assortativity coefficient: 0.0666
+
+Interpretation:
+==============
+
+The diameter of 15 indicates a network with longer paths between some diseases, suggesting more distinct genetic profiles between certain disease categories.
+The high average clustering coefficient of 0.6358 suggests that diseases tend to form tightly knit groups with a high density of shared genetic factors.
+The assortativity coefficient of 0.0666 is close to zero, suggesting no strong preference for diseases to connect based on the number of their genetic associations.
+
+The degree distribution shows that diseases have between 1 and 50 connections, with an average of 4.60 connections per disease.
+The degree distribution pattern suggests some diseases act as 'hubs' with many genetic associations, while most diseases have relatively few associations. This is characteristic of many biological networks and indicates the presence of diseases with broad genetic impacts.

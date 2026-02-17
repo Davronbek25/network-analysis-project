@@ -1,0 +1,44 @@
+Community Detection Evaluation Results for Bio-Diseasome Network
+============================================================
+
+Normalized Mutual Information (NMI) Results:
+----------------------------------------
+NMI measures how much information is shared between two community partitions.
+Values range from 0 (no mutual information) to 1 (perfect correlation).
+
+NMI Matrix:
+	Louvain	Girvan-Newman	Leiden
+Louvain	1.0000	0.7084	0.9383
+Girvan-Newman	0.7084	1.0000	0.6986
+Leiden	0.9383	0.6986	1.0000
+
+
+Adjusted Rand Index (ARI) Results:
+----------------------------------------
+ARI measures the similarity between two partitions, adjusted for chance.
+Values range from -1 to 1, where 1 indicates perfect agreement, 0 is random chance, and negative values indicate disagreement.
+
+ARI Matrix:
+	Louvain	Girvan-Newman	Leiden
+Louvain	1.0000	0.3378	0.8010
+Girvan-Newman	0.3378	1.0000	0.3184
+Leiden	0.8010	0.3184	1.0000
+
+
+Interpretation:
+========================================
+
+The highest NMI value of 0.9383 is between Louvain and Leiden, indicating these algorithms produce the most similar community structures in the bio-diseasome network.
+
+The lowest NMI value of 0.6986 is between Girvan-Newman and Leiden, suggesting these algorithms have the most different approaches to identifying disease communities.
+
+The highest ARI value of 0.8010 is between Louvain and Leiden, confirming strong agreement in how diseases are grouped based on their genetic associations.
+
+The lowest ARI value of 0.3184 is between Girvan-Newman and Leiden, indicating less agreement in disease grouping.
+
+The average NMI across all algorithm pairs is 0.7818, suggesting high overall consistency in community detection across the bio-diseasome network.
+
+The average ARI across all algorithm pairs is 0.4857, suggesting moderate agreement in disease grouping.
+
+Conclusion:
+The moderate consistency across algorithms suggests that while there is some agreement on community structure in the bio-diseasome network, there are also algorithm-specific differences in how disease communities are detected.
